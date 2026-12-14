@@ -1,0 +1,21 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Debug teacher training",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/scripts/train_teacher.py",
+      "console": "integratedTerminal",
+      "args": ["--epochs", "8"]
+    },
+    {
+      "name": "Debug student distillation",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/scripts/train_student.py",
+      "console": "integratedTerminal",
+      "args": ["--epochs", "12", "--alpha", "0.7", "--temperature", "4"]
+    }
+  ]
+}
